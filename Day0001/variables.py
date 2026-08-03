@@ -1,6 +1,8 @@
 
 name = "YAJ"
-age = "23" #change from int var (age=23) to string var (age="23")
+#change from int var (age=23) to string var (age="23")
+#age = 23
+age = "23"
 dream = "AI Engineer"
 
 print(name)
