@@ -6,3 +6,4 @@
                     - Python ang Git Basic Function & Commands
 - [x] Day 0002 - Python Fundamentals
 - [x] Day 0003 - Loops & Functions
+- [x] Day 0004 - Dictionaries, Tuples, Strings, and File Handling
