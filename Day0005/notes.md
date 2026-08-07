@@ -1,4 +1,4 @@
-### Day 5 Notes - Modules, Exception Handling, and OOP
+### Day 0005 Notes - Modules, Exception Handling, and OOP
 
 ## Topics Covered
 - Modules
@@ -25,7 +25,7 @@
 
 ## Things to Remember
 - Use modules to organize and reuse code.
-- Use `try...except` when taking user input.
+- Use `try...except` when taking user input, and `while` and `...else` if you want the user to loop back again untile he inputs the right value.
 - Classes help organize related data and behavior.
 - Objects created from the same class have their own separate data.
 - Use methods to define actions an object can perform.
