@@ -66,14 +66,10 @@ class BankAccount:
 
 
 
-accounts = [
-    account1 = BankAccount("Stuart", 5000),
-    account2 = BankAccount("Steve", 10000)
-]        
-
-
-account1 = BankAccount("Stuart", 5000)
-account2 = BankAccount("Steve", 10000)
+accounts = {
+    "Stuart" : BankAccount("Stuart", 5000),
+    "Steve" : BankAccount("Steve", 10000)
+}   
 
 while True:
     print("\n\nWELCOME TO THE TERMINAL BANK!\n\n")
