@@ -51,24 +51,16 @@ class BankAccount:
 
     def account_login(self):
 
-        while True:
-
-            user_name = input("\nPlease Enter your Username: ")
-
-            if user_name != self.name:
-                print("\nPlease enter a valid username.\n")
-                continue
-
-            print("\nLog In Succesfull")
-            break
+        print("\nLog In Succesfull\n")
+        print(f"======Welcome User {self.name}======")
         
 
-
-
+account1 = BankAccount("Stuart", 5000)
+account2 = BankAccount("Steve", 10000)
 
 accounts = {
-    "Stuart" : BankAccount("Stuart", 5000),
-    "Steve" : BankAccount("Steve", 10000)
+    "Stuart" : account1,
+    "Steve" : account2
 }   
 
 while True:
@@ -76,9 +68,53 @@ while True:
 
     while True:
 
+        user_acct_name = input("Please type your Account Name: ")
+        user_acct_name = user_acct_name.strip()
 
+        try:
+            accounts[user_acct_name]
+        except KeyError:
+            print("========ERROR======\n======Please Enter a Valid Username======")
+            continue
+
+        accounts[user_acct_name].account_login()
+
+        while True:
+
+            print("\nWhat Would You Like To Do Today?")
+            print("Type 1: Deposit")
+            print("Type 2: Widthraw")
+            print("Type 3: Check Balance")
+            print("Type 4: Log Out")
+
+            try:
+                user_choice = int(input("\nType Here: "))
+            except ValueError:
+                print("Please type the correct input!\n")
+                continue
+            else:
+                if user_choice == 1 or user_choice == 2 or user_choice == 3 or user_choice == 4:
+                    print("Proceed\n")
+                else:
+                    print("Please type the correct Transaction Number!\n")
+                    continue
+
+            if user_choice == 1:
+                print("1")
+                accounts[user_acct_name].deposit()
+            if user_choice == 2:
+                accounts[user_acct_name].withdraw()
+            if user_choice == 3:
+                accounts[user_acct_name].check_balance()
+            if user_choice == 4:
+                print("\n======= LOGGING OUT ======\n")
+                break
+        #print(accounts[user_acct_name])
+
+        print("\n====== LOG OUT SUCCEFULL ======\n")
         break
 
+    print("\n====== THANK YOU FOR USING THE TERMINAL BANK ======\n")
     break
 
 
