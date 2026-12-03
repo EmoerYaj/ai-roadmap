@@ -1,6 +1,5 @@
 ### Review and Refresher on Day 0001
-## Variables, Conditions, Loops, and Functions
-
+## Variables and Input
 
 ### Variables ###
 
@@ -20,3 +19,4 @@ print("This let's the user input his own variables rather than declaring it with
 name2 = input("Name: ")
 age2 = input("Age: ")
 print(f"Name: {name2}, Age: {age2}")
+
