@@ -47,3 +47,16 @@ while True:
 # Functions #
 # A functions lets you use a code without it being used until it is called
 # we first declare it and call it when it's time to use it
+
+def function(string):
+    print(f"This is function and the message is {string}")
+
+function("Summon")
+function("Called")
+
+
+def calculus(a, b):
+    return a+b
+
+result = calculus(2,3)
+print(result)
