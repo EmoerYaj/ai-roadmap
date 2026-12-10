@@ -44,3 +44,6 @@ while True:
     else:
         break
 
+# Functions #
+# A functions lets you use a code without it being used until it is called
+# we first declare it and call it when it's time to use it

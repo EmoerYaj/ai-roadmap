@@ -1,6 +1,6 @@
 ### Tuples
 # Tuples is a list but can not be changed unliked array
-# Tuples is also unchangable, we can not add or remove items
+
 
 
 # We could use tuples to make sure it's value wont change
